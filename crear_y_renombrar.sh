@@ -1,3 +1,4 @@
+#!/bin/bash
 echo "Como le quieres llamar al archivo"
 read nombre
 touch $nombre
